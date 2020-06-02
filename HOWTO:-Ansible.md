@@ -4,15 +4,17 @@ Hostname: (Centos) hostnamectl set-hostname <new name>
 Default virtual switch to communicate with the internet on eth0
 Additional internal switch with static IPs on eth1:
 (CentOS)
-Vim /etc/sysconfig/network-scripts/ifcfg-eth1
+`vim /etc/sysconfig/network-scripts/ifcfg-eth1
 DEVICE=eth1
 BOOTPROTO=none
 ONBOOT=yes
 PREFIX=24
 IPADDR=169.254.1.100 (169.254.0.0/16?)
-Systemctl restart network
-
+systemctl restart network
+`
 # Ansible installation
+installation from standard package system depending on the Linux distribution. Here CentOS, hence rpms
+
 # Ansible configuration
 Hosts configured in /etc/ansible/hosts (just a standard inventory - to change it one has to change inventory value in ansible.cfg, hosts is the default)
 `ansible --list-hosts all`
