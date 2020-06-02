@@ -16,6 +16,12 @@ Additional internal switch with static IPs on eth1:
 installation from standard package system depending on the Linux distribution. Here CentOS, hence rpms.
 
 # Ansible configuration
+* inventory
 Hosts configured in /etc/ansible/hosts (just a standard inventory - to change it one has to change inventory value in ansible.cfg, hosts is the default)\
-`ansible --list-hosts all`
+`ansible --list-hosts all`\
+It is recommended to include also an ansible controller into the inventory in order to manage itself. To simplify that one should add an ansible_connection spec like:\
+`[control]`\
+`ansible-controller ansible_connection=local`
 
+
+I
