@@ -1,9 +1,9 @@
 # Virtual machines setup
 Addresses within 192.168.180.0/24
-Hostname: (Centos) hostnamectl set-hostname <new name>
+Hostname: (Centos) `hostnamectl set-hostname <new name>`
 Default virtual switch to communicate with the internet on eth0
 Additional internal switch with static IPs on eth1:
-(CentOS)
+* (CentOS)
 `vim /etc/sysconfig/network-scripts/ifcfg-eth1
 DEVICE=eth1
 BOOTPROTO=none
