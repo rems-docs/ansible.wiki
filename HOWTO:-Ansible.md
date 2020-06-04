@@ -37,4 +37,9 @@ There is plenty of possibilities:
 * `ansible -m ping <target>`
 * `ansible -m command -a '<command spec e.g. hostname>' <target>`
 
-I
+# Playbooks
+Example:
+`---`
+  `- hosts: all`
+    `tasks:`
+      `- command: hostname`
