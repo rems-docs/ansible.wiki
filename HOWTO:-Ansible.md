@@ -23,5 +23,18 @@ It is recommended to include also an ansible controller into the inventory in or
 `[control]`\
 `ansible-controller ansible_connection=local`
 
+# Ansible control
+## Targets
+One of elementary elements of the command is target specification like
+`ansible -m ping all`, where all is a target specification.\
+There is plenty of possibilities:
+* `all` - all hosts from the repository
+* `*` - wildcards as usual
+* section names like `control`
+* several sections connected by colon like `webservers:control`
+
+## Modes
+* `ansible -m ping <target>`
+* `ansible -m command -a '<command spec e.g. hostname>' <target>`
 
 I
