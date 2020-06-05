@@ -39,7 +39,13 @@ There is plenty of possibilities:
 
 # Playbooks
 Example:
-`---`\
-  `- hosts: all`\
-    `tasks:`\
-      `- command: hostname`
+<pre>
+---
+  - hosts: all
+    tasks:
+      - name: a custom command
+        command: hostname
+
+      - name: 
+</pre>      
+
