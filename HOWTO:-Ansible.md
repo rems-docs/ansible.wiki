@@ -46,6 +46,13 @@ Example:
       - name: a custom command
         command: hostname
 
-      - name: 
+      - name: deploy to control
+        git: 
+          repo:git@github.com:mylogin/hello.git
+          dest: /home/mylogin/hello
+
+      - name: a transfer
+        copy: src=/home/mylogin/hello dest=/home/svc/hello
+        
 </pre>      
 
