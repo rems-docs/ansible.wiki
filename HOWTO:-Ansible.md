@@ -53,6 +53,10 @@ Example:
 
       - name: a transfer
         copy: src=/home/mylogin/hello dest=/home/svc/hello
-        
+        notify: action to be performed after something
+
+    handlers:
+      - name: action to be performed after something
+        command: ls -l
 </pre>      
 
